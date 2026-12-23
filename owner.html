@@ -26,7 +26,7 @@ a{color:#8ea4ff}
   <div id="gate">
     <h1>لوحة المالك</h1>
     <p>أدخل رمز الدخول لعرض عدد الزيارات.</p>
-    <input id="code" type="password" inputmode="numeric" placeholder="••••" autocomplete="off">
+    <input id="code" type="text" inputmode="numeric" placeholder="••••" autocomplete="off">
     <button onclick="check()">دخول</button>
     <div class="err hidden" id="err">الرمز غير صحيح.</div>
   </div>
@@ -45,8 +45,13 @@ function load(){
     .then(r=>r.json()).then(d=>{document.getElementById('visits').textContent=(d.value||0).toLocaleString('ar-EG');document.getElementById('ts').textContent=new Date().toLocaleString('ar-EG')})
     .catch(()=>{document.getElementById('visits').textContent='تعذر الجلب';});
 }
+function norm(v){
+  return (v||'').replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660))
+                 .replace(/[\u06F0-\u06F9]/g,d=>String(d.charCodeAt(0)-0x06F0))
+                 .replace(/[\s\u200f\u200e]/g,'');
+}
 function check(){
-  if(document.getElementById('code').value.trim()===CODE){
+  if(norm(document.getElementById('code').value)===norm(CODE)){
     document.getElementById('gate').classList.add('hidden');
     document.getElementById('dash').classList.remove('hidden');
     try{sessionStorage.setItem('smOwner','1')}catch(e){}
