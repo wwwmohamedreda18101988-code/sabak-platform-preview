@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سباك ميامي بلاتفورم | سباكة وكشف تسربات المياه - محمد أبو رضا</title>
+<meta name="description" content="منصة سباك ميامي بلاتفورم: سباكة وكشف تسربات المياه في ميامي والعيسوي بالإسكندرية. محمد أبو رضا. هاتف وواتساب 01283482864.">
+<meta name="theme-color" content="#05060f">
+<meta property="og:title" content="سباك ميامي بلاتفورم">
+<meta property="og:description" content="سباكة وكشف تسربات المياه - ميامي، الإسكندرية. محمد أبو رضا - 01283482864">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#04050d;
+  --navy:#070b1e;
+  --navy2:#0b1230;
+  --blue:#1f3bff;
+  --blue-lt:#5f7bff;
+  --gold:#ffd166;
+  --gold-dp:#c8961f;
+  --red:#ff2d55;
+  --amber:#ffb703;
+  --green:#16d97a;
+  --teal:#00d4ff;
+  --violet:#8b5cf6;
+  --text:#f2f6ff;
+  --muted:#a7b4d6;
+  --r:24px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--ink);color:var(--text);line-height:1.75;font-size:16px;
+  overflow-x:hidden;padding-bottom:92px;
+}
+/* ===== living background ===== */
+.bg{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:
+  radial-gradient(1200px 800px at 80% -10%,#121a4a 0%,transparent 60%),
+  radial-gradient(900px 700px at 0% 20%,#0a1030 0%,transparent 55%),
+  linear-gradient(180deg,#04050d,#070b1e 45%,#04050d)}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.b1{width:52vw;height:52vw;background:radial-gradient(circle,#ff2d55,transparent 65%);top:-12%;right:-10%}
+.b2{width:46vw;height:46vw;background:radial-gradient(circle,#1f3bff,transparent 65%);top:18%;left:-14%;animation-delay:-6s}
+.b3{width:40vw;height:40vw;background:radial-gradient(circle,#16d97a,transparent 65%);bottom:6%;right:-8%;animation-delay:-11s;opacity:.4}
+.b4{width:34vw;height:34vw;background:radial-gradient(circle,#ffb703,transparent 65%);bottom:26%;left:8%;animation-delay:-16s;opacity:.32}
+@keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-4%,5%,0) scale(1.12)}100%{transform:translate3d(5%,-4%,0) scale(1.05)}}
+.grid-lines{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 70%);
+  -webkit-mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 70%)}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 16px}
+
+/* ===== header ===== */
+.topbar{position:sticky;top:0;z-index:70;background:linear-gradient(180deg,rgba(4,5,13,.95),rgba(4,5,13,.6));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,209,102,.25)}
+.topbar-in{display:flex;align-items:center;gap:12px;padding:10px 16px;max-width:1140px;margin:0 auto}
+.logo{width:48px;height:48px;flex:0 0 auto;animation:logoPulse 4s ease-in-out infinite}
+@keyframes logoPulse{0%,100%{filter:drop-shadow(0 0 6px rgba(255,209,102,.45))}50%{filter:drop-shadow(0 0 18px rgba(255,209,102,.85))}}
+.brand{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand b{font-size:18px;font-weight:900;color:#fff;letter-spacing:.2px}
+.brand span{font-size:11.5px;font-weight:700;background:linear-gradient(90deg,var(--gold),#fff3b0,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shimmer 5s linear infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+.top-call{margin-inline-start:auto;display:none;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font-weight:900;font-size:14px;color:#2a1500;
+  background:linear-gradient(180deg,#ffe9a8,var(--gold) 45%,var(--gold-dp));
+  box-shadow:0 10px 24px -10px rgba(255,209,102,.9),inset 0 1px 0 rgba(255,255,255,.85),inset 0 -3px 8px rgba(0,0,0,.25)}
+
+/* ===== hero ===== */
+.hero{position:relative;padding:22px 0 6px;overflow:hidden}
+.hero-grid{display:grid;gap:20px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;color:#0a0620;border-radius:999px;padding:6px 15px;
+  background:linear-gradient(90deg,var(--green),var(--teal));box-shadow:0 8px 20px -8px rgba(0,212,255,.8)}
+h1{font-size:clamp(36px,10vw,64px);line-height:1.03;margin:14px 0 8px;font-weight:900;letter-spacing:-1px;color:#fff;
+  text-shadow:0 6px 30px rgba(31,59,255,.55),0 1px 0 rgba(255,255,255,.35)}
+h1 .grad{display:block;background:linear-gradient(92deg,#ff2d55,#ffb703 32%,#16d97a 64%,#00d4ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  background-size:220% 100%;animation:flow 9s linear infinite;filter:drop-shadow(0 6px 18px rgba(255,45,85,.35))}
+@keyframes flow{to{background-position:-220% 0}}
+.h1-sub{display:block;font-size:clamp(17px,4.4vw,24px);font-weight:800;color:#ffe9a8;margin-top:8px;letter-spacing:0}
+.lede{color:#c8d4f2;font-size:15.5px;margin:12px 0 0;max-width:54ch}
+.owner{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font-size:14.5px;color:#e7eeff;padding:7px 14px;border-radius:999px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.owner .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green);animation:blink 2.2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35;transform:scale(.8)}}
+.owner b{color:#fff;font-weight:900}
+.facts{display:grid;gap:9px;margin-top:16px}
+.fact{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#cfdaf5}
+.fact .ic{width:34px;height:34px;border-radius:11px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(160deg,#1b2a63,#080d22);border:1px solid rgba(255,255,255,.16);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 16px -10px #000}
+.fact .ic svg{width:18px;height:18px}
+.fact b{color:#fff;font-weight:800}
+.cta-row{display:flex;flex-wrap:wrap;gap:11px;margin-top:20px}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 24px;border-radius:18px;font-weight:900;font-size:16px;min-height:56px;overflow:hidden;
+  transition:transform .16s ease,box-shadow .2s ease,filter .2s ease}
+.btn svg{width:21px;height:21px}
+.btn:active{transform:translateY(2px) scale(.985)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);transform:translateX(-120%);animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.btn-gold{color:#2a1500;background:linear-gradient(180deg,#fff0b8,var(--gold) 42%,#b5821a);
+  box-shadow:0 16px 34px -14px rgba(255,183,3,.95),inset 0 2px 0 rgba(255,255,255,.9),inset 0 -4px 10px rgba(0,0,0,.3)}
+.btn-wa{color:#03210f;background:linear-gradient(180deg,#6cf79b,#12d15f 45%,#0a8f42);
+  box-shadow:0 16px 34px -14px rgba(22,217,122,.95),inset 0 2px 0 rgba(255,255,255,.6),inset 0 -4px 10px rgba(0,0,0,.25)}
+.btn-red{color:#fff;background:linear-gradient(180deg,#ff5c7c,#ff2d55 45%,#b3123a);
+  box-shadow:0 16px 34px -14px rgba(255,45,85,.95),inset 0 2px 0 rgba(255,255,255,.4),inset 0 -4px 10px rgba(0,0,0,.3)}
+.btn-ghost{color:#eef3ff;background:linear-gradient(180deg,rgba(95,123,255,.35),rgba(10,17,48,.9));border:1px solid rgba(140,170,255,.5);
+  box-shadow:0 14px 30px -16px rgba(31,59,255,.95),inset 0 1px 0 rgba(255,255,255,.2)}
+
+/* ===== hero art ===== */
+.hero-art{position:relative;border-radius:32px;padding:8px;overflow:hidden;
+  background:linear-gradient(160deg,rgba(31,59,255,.35),rgba(255,45,85,.16) 45%,rgba(6,9,24,.96));
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 40px 80px -36px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.22),0 0 60px -20px rgba(31,59,255,.7)}
+.hero-art::before{content:"";position:absolute;inset:-2px;border-radius:34px;padding:2px;pointer-events:none;
+  background:conic-gradient(from 0deg,#ff2d55,#ffb703,#16d97a,#00d4ff,#8b5cf6,#ff2d55);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  opacity:.55;animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-art svg{width:100%;height:auto;border-radius:26px;position:relative;z-index:1}
+.hero-art .glow{position:absolute;inset:auto 10% -20% 10%;height:60%;background:radial-gradient(closest-side,rgba(0,212,255,.45),transparent 70%);filter:blur(24px);z-index:0}
+.float{animation:floaty 7s ease-in-out infinite}
+.f2{animation-delay:-2.4s}.f3{animation-delay:-4.2s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ===== ticker ===== */
+.ticker{margin-top:18px;overflow:hidden;border-block:1px solid rgba(255,255,255,.1);background:linear-gradient(90deg,rgba(255,45,85,.18),rgba(31,59,255,.18),rgba(22,217,122,.18));padding:9px 0}
+.ticker-track{display:flex;gap:26px;width:max-content;animation:marquee 26s linear infinite}
+.ticker span{font-size:13.5px;font-weight:800;color:#fff;white-space:nowrap;display:inline-flex;align-items:center;gap:9px}
+.ticker span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+@keyframes marquee{to{transform:translateX(50%)}}
+
+/* ===== section heads ===== */
+.sec{padding:34px 0 4px;position:relative}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+h2{font-size:clamp(24px,6vw,36px);margin:0;font-weight:900;letter-spacing:-.5px;color:#fff}
+h2 .grad{background:linear-gradient(92deg,#ffb703,#ff2d55 45%,#8b5cf6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2 .bar{display:block;width:64px;height:5px;border-radius:5px;margin-top:9px;
+  background:linear-gradient(90deg,#ff2d55,#ffb703,#16d97a,#00d4ff);box-shadow:0 0 18px rgba(255,183,3,.7)}
+.sec-sub{margin:0;color:var(--muted);font-size:13.5px;max-width:44ch}
+
+/* ===== service tiles (3D glossy) ===== */
+.services{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:11px;padding:16px 14px 14px;border-radius:22px;text-align:start;overflow:hidden;isolation:isolate;
+  background:
+    radial-gradient(120% 90% at 18% 0%,var(--a-soft),transparent 62%),
+    linear-gradient(165deg,#141d47 0%,#0a1030 46%,#05070f 100%);
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 20px 34px -16px rgba(0,0,0,.95),inset 0 2px 0 rgba(255,255,255,.32),inset 0 -8px 16px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.35);
+  transition:transform .2s cubic-bezier(.2,.7,.3,1.2),box-shadow .25s ease;
+  min-height:140px}
+.tile::before{content:"";position:absolute;inset:0;border-radius:22px;pointer-events:none;z-index:2;
+  background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,0) 34%);mix-blend-mode:screen;opacity:.85}
+.tile::after{content:"";position:absolute;top:0;bottom:0;width:60%;left:-70%;z-index:3;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.42),transparent);transform:skewX(-18deg);
+  animation:shine 6.5s ease-in-out infinite}
+@keyframes shine{0%,72%{left:-70%}92%,100%{left:130%}}
+.tile .edge{position:absolute;inset:0;border-radius:22px;pointer-events:none;z-index:1;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 26px -6px var(--a-soft)}
+.tile:active{transform:translateY(3px) scale(.98);box-shadow:0 8px 16px -10px #000,inset 0 3px 10px rgba(0,0,0,.7),inset 0 -2px 0 rgba(255,255,255,.15)}
+.tile-ico{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;flex:0 0 auto;position:relative;z-index:4;
+  background:linear-gradient(150deg,var(--a-lt),var(--a) 55%,var(--a-dp));
+  border:1px solid rgba(255,255,255,.5);
+  box-shadow:0 10px 18px -8px rgba(0,0,0,.95),inset 0 2px 0 rgba(255,255,255,.8),inset 0 -6px 12px rgba(0,0,0,.35),0 0 22px -6px var(--a)}
+.tile-ico svg{width:31px;height:31px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))}
+.tile-name{font-size:14px;font-weight:900;line-height:1.4;color:#fff;position:relative;z-index:4;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.tile-more{font-size:11.5px;font-weight:900;display:inline-flex;align-items:center;gap:4px;margin-top:auto;position:relative;z-index:4;
+  color:#0a0620;padding:5px 11px;border-radius:999px;background:linear-gradient(180deg,#ffe9a8,var(--gold) 60%,#c8961f);
+  box-shadow:0 6px 14px -8px rgba(255,209,102,.9),inset 0 1px 0 rgba(255,255,255,.8)}
+.tile-more svg{width:12px;height:12px}
+
+/* ===== social row ===== */
+.social-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.soc{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;border-radius:18px;font-size:10.5px;font-weight:800;color:#eaf0ff;
+  background:linear-gradient(170deg,rgba(255,255,255,.1),rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:0 14px 26px -16px #000,inset 0 1px 0 rgba(255,255,255,.2);
+  transition:transform .18s ease,box-shadow .2s ease}
+.soc:active{transform:translateY(2px) scale(.97)}
+.soc .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  box-shadow:0 8px 18px -8px rgba(0,0,0,.9),inset 0 2px 0 rgba(255,255,255,.35),inset 0 -3px 8px rgba(0,0,0,.25)}
+.soc .ico svg{width:27px;height:27px}
+.soc-fb .ico{background:linear-gradient(160deg,#4293ff,#1877f2 60%,#0b57b8)}
+.soc-wa .ico{background:linear-gradient(160deg,#5ff58f,#25d366 55%,#0f9b48)}
+.soc-ig .ico{background:linear-gradient(45deg,#ffd776,#ff543e 38%,#c837ab 65%,#6a4bff)}
+.soc-tt .ico{background:linear-gradient(160deg,#2b2b2b,#000 60%,#111);border:1px solid rgba(255,255,255,.25)}
+.soc-yt .ico{background:linear-gradient(160deg,#ff6a6a,#ff0000 55%,#b30000)}
+.soc-map .ico{background:linear-gradient(160deg,#7fd3ff,#34a853 45%,#ea4335)}
+.soc-site .ico{background:linear-gradient(160deg,#ffe9a8,#ffd166 55%,#c8961f)}
+
+/* ===== detail ===== */
+.detail{padding:16px 0 8px;display:none}
+.detail.on{display:block;animation:pop .32s cubic-bezier(.2,.8,.3,1.1)}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.home-view.off{display:none}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:900;color:#fff;border-radius:999px;padding:9px 16px;margin-bottom:16px;
+  background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 10px 22px -14px #000,inset 0 1px 0 rgba(255,255,255,.25)}
+.back svg{width:15px;height:15px}
+.detail-card{position:relative;border-radius:28px;padding:20px 18px;overflow:hidden;
+  background:radial-gradient(120% 90% at 85% 0%,var(--a-soft),transparent 60%),linear-gradient(170deg,#131c44,#06091a 70%);
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 30px 60px -30px #000,inset 0 2px 0 rgba(255,255,255,.25),inset 0 -10px 24px rgba(0,0,0,.5)}
+.detail-head{display:flex;align-items:center;gap:14px;position:relative;z-index:2}
+.detail-head .tile-ico{width:64px;height:64px;border-radius:19px}
+.detail-head .tile-ico svg{width:36px;height:36px}
+.detail h3{font-size:21px;margin:0;font-weight:900;color:#fff;line-height:1.3}
+.kicker{font-size:11.5px;font-weight:900;color:var(--gold);letter-spacing:.3px}
+.detail p{color:#cdd9f6;font-size:14.5px;margin:14px 0 0;position:relative;z-index:2}
+.detail ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:9px;position:relative;z-index:2}
+.detail li{display:flex;gap:9px;align-items:flex-start;font-size:14px;color:#dbe5fa}
+.detail li svg{width:18px;height:18px;flex:0 0 auto;margin-top:4px}
+.detail .cta-row{margin-top:20px;position:relative;z-index:2}
+.note{margin-top:14px;font-size:12.5px;color:#a9b8d8;border-top:1px dashed rgba(255,255,255,.18);padding-top:12px;position:relative;z-index:2}
+
+/* ===== contact ===== */
+.contact{position:relative;border-radius:28px;padding:20px 18px;overflow:hidden;
+  background:radial-gradient(120% 80% at 100% 0%,rgba(255,183,3,.28),transparent 60%),radial-gradient(100% 80% at 0% 100%,rgba(31,59,255,.32),transparent 60%),linear-gradient(170deg,#0f1740,#05070f);
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 30px 60px -30px #000,inset 0 2px 0 rgba(255,255,255,.22),inset 0 -10px 24px rgba(0,0,0,.5)}
+.booking-line{font-size:16.5px;font-weight:900;margin:0;color:#fff;line-height:1.5}
+.contact-rows{display:grid;gap:13px;margin-top:16px}
+.crow{display:flex;gap:11px;align-items:flex-start;font-size:14px;color:#cfdaf5}
+.crow .ic{width:34px;height:34px;border-radius:11px;flex:0 0 auto;display:grid;place-items:center;background:linear-gradient(160deg,#1b2a63,#080d22);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 16px -10px #000}
+.crow .ic svg{width:18px;height:18px}
+.crow b{display:block;color:var(--gold);font-weight:900;font-size:12.5px;margin-bottom:2px}
+.crow a{color:#fff;font-weight:800}
+.hours-table{display:grid;grid-template-columns:1fr auto;gap:6px 10px;font-size:13.5px;color:#cfdaf5;margin-top:2px}
+.hours-table .off{color:#ff8fa6;font-weight:900}
+
+/* ===== areas ===== */
+.areas{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px}
+.chip{font-size:13.5px;font-weight:800;color:#0a0620;padding:9px 15px;border-radius:999px;
+  background:linear-gradient(180deg,#fff3c4,var(--gold) 55%,#d8a52a);
+  box-shadow:0 10px 20px -12px rgba(255,209,102,.95),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -3px 8px rgba(0,0,0,.2);
+  transition:transform .16s ease}
+.chip:nth-child(3n+2){background:linear-gradient(180deg,#8bf0b8,var(--green) 55%,#0d9a52);color:#02220f}
+.chip:nth-child(3n+3){background:linear-gradient(180deg,#9fb4ff,var(--blue) 55%,#1226a8);color:#fff}
+.chip:active{transform:translateY(2px) scale(.97)}
+
+/* ===== original site link ===== */
+.link-card{position:relative;margin-top:18px;border-radius:24px;padding:16px;display:flex;align-items:center;gap:14px;overflow:hidden;
+  background:radial-gradient(120% 100% at 100% 0%,rgba(0,212,255,.3),transparent 60%),linear-gradient(170deg,#101a44,#05070f);
+  border:1px solid rgba(255,255,255,.16);box-shadow:0 22px 44px -24px #000,inset 0 1px 0 rgba(255,255,255,.2)}
+.link-card .lc-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:0 0 auto;
+  background:linear-gradient(160deg,#ffe9a8,var(--gold) 55%,#c8961f);box-shadow:0 8px 18px -8px rgba(255,209,102,.9),inset 0 1px 0 rgba(255,255,255,.85)}
+.link-card .lc-ico svg{width:26px;height:26px}
+.link-card b{display:block;font-size:14.5px;color:#fff}
+.link-card small{color:var(--muted);font-size:12.5px}
+.link-card .btn{margin-inline-start:auto;padding:12px 16px;font-size:13.5px;min-height:46px;white-space:nowrap}
+
+/* ===== footer ===== */
+footer{margin-top:38px;padding:28px 0 34px;border-top:1px solid rgba(255,255,255,.12);text-align:center;position:relative}
+footer .fname{font-weight:900;color:#fff;font-size:16px}
+footer .fsub{font-size:12.5px;color:var(--muted);margin-top:4px}
+footer .fline{font-size:11.5px;color:#8496b8;margin-top:12px}
+
+/* ===== sticky ===== */
+.sticky{position:fixed;inset-inline:0;bottom:0;z-index:90;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,rgba(4,5,13,.35),rgba(4,5,13,.97) 55%);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid rgba(255,255,255,.14)}
+.sticky .btn{flex:1;min-height:56px;font-size:16.5px;border-radius:16px}
+
+/* ===== reveal ===== */
+.reveal{opacity:0;transform:translateY(26px) scale(.985);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (min-width:560px){
+  .services{grid-template-columns:repeat(3,1fr)}
+  .social-row{grid-template-columns:repeat(7,1fr)}
+  .facts{grid-template-columns:1fr 1fr}
+  .tile{min-height:152px}
+}
+@media (min-width:920px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .top-call{display:inline-flex}
+  .hero{padding:40px 0 10px}
+  .hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:38px}
+  .services{grid-template-columns:repeat(3,1fr);gap:18px}
+  .tile{min-height:176px;padding:20px 18px 18px}
+  .tile-ico{width:62px;height:62px;border-radius:19px}
+  .tile-ico svg{width:35px;height:35px}
+  .tile-name{font-size:15.5px}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:28px}
+  .booking-line{font-size:19px}
+  .detail-card{padding:30px}
+  .sec{padding:54px 0 8px}
+  .soc{font-size:12px;padding:14px 8px}
+  .soc .ico{width:54px;height:54px}
+  .soc .ico svg{width:31px;height:31px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ===== photo layers (v2.1) ===== */
+.tile-photo{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;opacity:.62;filter:saturate(1.12) contrast(1.04);transition:transform .5s ease,opacity .3s ease}
+.tile:active .tile-photo{transform:scale(1.04)}
+.veil{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,20,.25) 0%,rgba(5,7,20,.62) 45%,rgba(5,7,20,.93) 100%)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px;position:relative;z-index:2}
+.gallery figure{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.2);box-shadow:0 16px 30px -18px #000}
+.gallery img{width:100%;height:120px;object-fit:cover;display:block}
+.gallery figure:first-child{grid-column:1/-1}
+.gallery figure:first-child img{height:186px}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:8px 10px;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(180deg,transparent,rgba(4,6,18,.92))}
+.fmarquee{overflow:hidden;margin-top:26px;padding:11px 0;border-block:1px solid rgba(255,255,255,.14);
+  background:linear-gradient(90deg,rgba(255,45,85,.22),rgba(31,59,255,.22),rgba(22,217,122,.22),rgba(255,183,3,.22))}
+.fmarquee .ticker-track{animation-duration:16s}
+@media (min-width:560px){.social-row{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:920px){
+  .social-row{grid-template-columns:repeat(8,1fr)}
+  .gallery figure:first-child img{height:230px}
+  .gallery img{height:150px}
+}
+</style>
+</head>
+<body>
+<div class="bg"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span></div>
+<div class="grid-lines"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="lgHex" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f3bff"/><stop offset=".55" stop-color="#0b1230"/><stop offset="1" stop-color="#04050d"/></linearGradient>
+        <linearGradient id="lgGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c9"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#b5821a"/></linearGradient>
+      </defs>
+      <path d="M32 3 58 17.5v29L32 61 6 46.5v-29z" fill="url(#lgHex)" stroke="url(#lgGold)" stroke-width="2.6"/>
+      <path d="M32 9.5 52.5 21v23L32 54.5 11.5 44V21z" fill="none" stroke="rgba(255,209,102,.35)" stroke-width="1"/>
+      <text x="32" y="41" text-anchor="middle" font-family="Tajawal,Arial" font-size="26" font-weight="800" fill="url(#lgGold)">م</text>
+    </svg>
+    <div class="brand"><b>سباك ميامي</b><span>بلاتفورم · محمد أبو رضا</span></div>
+    <a class="top-call" href="tel:01283482864">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+      01283482864
+    </a>
+  </div>
+</header>
+
+<main>
+<div id="homeView" class="home-view">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow reveal">سباكة وكشف تسربات المياه</span>
+        <h1 class="reveal">سباك ميامي<span class="grad">بلاتفورم</span><span class="h1-sub">سباكة وكشف تسربات المياه</span></h1>
+        <p class="lede reveal">خدمات السباكة وكشف تسربات المياه بالأجهزة الصوتية في ميامي والعيسوي بالإسكندرية، مع تفاصيل كل خدمة ووسيلة تواصل مباشرة.</p>
+        <div class="owner reveal"><span class="dot"></span>صاحب العمل: <b>محمد أبو رضا</b></div>
+        <div class="facts reveal">
+          <div class="fact">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8fa6" stroke-width="2" stroke-linecap="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <span><b>العنوان:</b> 57 شارع محمود العيسوي، ميامي، الإسكندرية</span>
+          </div>
+          <div class="fact">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+            <span><b>المواعيد:</b> السبت إلى الخميس، 12 ظهرا إلى 10 مساء. الجمعة إجازة</span>
+          </div>
+        </div>
+        <div class="cta-row reveal">
+          <a class="btn btn-gold" href="tel:01283482864">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+            اتصال
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/201283482864" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4zm-3.3 4.2c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 2 .8 2.4.7 2.9.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.3-.4-.5-.4z"/></svg>
+            واتساب
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <span class="glow"></span>
+        <svg viewBox="0 0 640 560" role="img" aria-label="خزان بولي أخضر وخزان فايبر جلاس أبيض وموتور مياه ووصلات ومواسير بولي">
+          <defs>
+            <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a7a3c"/><stop offset=".2" stop-color="#3ce87f"/><stop offset=".55" stop-color="#16b45c"/><stop offset="1" stop-color="#064f27"/></linearGradient>
+            <linearGradient id="gGreenTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dffb4"/><stop offset="1" stop-color="#0f8a49"/></linearGradient>
+            <linearGradient id="gWhite" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fa4c4"/><stop offset=".2" stop-color="#ffffff"/><stop offset=".55" stop-color="#e6eefb"/><stop offset="1" stop-color="#9fb0ca"/></linearGradient>
+            <linearGradient id="gWhiteTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfdcf0"/></linearGradient>
+            <linearGradient id="gRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7d95"/><stop offset=".45" stop-color="#ff2d55"/><stop offset="1" stop-color="#9c0f30"/></linearGradient>
+            <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d7a8d"/><stop offset=".25" stop-color="#eef3fa"/><stop offset=".6" stop-color="#9dabbd"/><stop offset="1" stop-color="#4f5b6c"/></linearGradient>
+            <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d97ff"/><stop offset=".5" stop-color="#1f3bff"/><stop offset="1" stop-color="#0a1a7a"/></linearGradient>
+            <linearGradient id="gBrass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4bd"/><stop offset=".45" stop-color="#ffd166"/><stop offset="1" stop-color="#9c7014"/></linearGradient>
+            <linearGradient id="gPipeW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e8eef8"/><stop offset="1" stop-color="#aebbcf"/></linearGradient>
+            <linearGradient id="gPipeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cf79b"/><stop offset=".5" stop-color="#16d97a"/><stop offset="1" stop-color="#0a7a3c"/></linearGradient>
+            <radialGradient id="glowRed" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff2d55" stop-opacity=".55"/><stop offset="1" stop-color="#ff2d55" stop-opacity="0"/></radialGradient>
+            <radialGradient id="glowCyan" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#00d4ff" stop-opacity=".45"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
+            <radialGradient id="glowGold" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd166" stop-opacity=".4"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+            <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="11"/></filter>
+          </defs>
+          <rect width="640" height="560" fill="#070c22"/>
+          <rect width="640" height="560" fill="url(#glowRed)" opacity=".55"/>
+          <circle cx="120" cy="300" r="170" fill="url(#glowCyan)"/>
+          <circle cx="520" cy="140" r="130" fill="url(#glowGold)"/>
+          <ellipse cx="320" cy="516" rx="278" ry="26" fill="#04060f"/>
+          <ellipse cx="320" cy="516" rx="278" ry="26" fill="#000" opacity=".45"/>
+
+          <g class="float">
+            <ellipse cx="176" cy="452" rx="112" ry="18" fill="#000" opacity=".5" filter="url(#soft)"/>
+            <path d="M96 156c0-22 36-34 80-34s80 12 80 34v258c0 20-36 32-80 32s-80-12-80-32z" fill="url(#gGreen)"/>
+            <ellipse cx="176" cy="156" rx="80" ry="24" fill="url(#gGreenTop)"/>
+            <ellipse cx="176" cy="156" rx="80" ry="24" fill="none" stroke="#0a5c30" stroke-width="1.6" opacity=".8"/>
+            <ellipse cx="176" cy="146" rx="34" ry="10" fill="#3ce87f" stroke="#0a5c30" stroke-opacity=".5"/>
+            <ellipse cx="176" cy="143" rx="20" ry="6" fill="#0b6b39"/>
+            <g stroke="#053b20" stroke-opacity=".5" stroke-width="4"><path d="M96 214q80 20 160 0"/><path d="M96 268q80 20 160 0"/><path d="M96 322q80 20 160 0"/><path d="M96 376q80 20 160 0"/></g>
+            <g stroke="#9dffc8" stroke-opacity=".45" stroke-width="3"><path d="M96 208q80 20 160 0"/><path d="M96 262q80 20 160 0"/><path d="M96 316q80 20 160 0"/><path d="M96 370q80 20 160 0"/></g>
+            <path d="M112 176v230" stroke="#c8ffdd" stroke-width="13" opacity=".4" stroke-linecap="round"/>
+            <path d="M236 186v218" stroke="#04371d" stroke-width="10" opacity=".55" stroke-linecap="round"/>
+            <rect x="136" y="240" width="80" height="86" rx="9" fill="#f4faf7" opacity=".95"/>
+            <path d="M150 262h52M150 280h52M150 298h34" stroke="#0f8a49" stroke-width="5" stroke-linecap="round"/>
+          </g>
+
+          <g class="float f2">
+            <ellipse cx="470" cy="432" rx="96" ry="16" fill="#000" opacity=".45" filter="url(#soft)"/>
+            <path d="M392 168c0-26 35-40 78-40s78 14 78 40v244c0 22-35 34-78 34s-78-12-78-34z" fill="url(#gWhite)"/>
+            <ellipse cx="470" cy="168" rx="78" ry="24" fill="url(#gWhiteTop)"/>
+            <ellipse cx="470" cy="168" rx="78" ry="24" fill="none" stroke="#b8c4d4" stroke-width="1.2"/>
+            <ellipse cx="470" cy="160" rx="30" ry="9" fill="#eef4fc" stroke="#c3cddb"/>
+            <rect x="392" y="392" width="156" height="16" fill="#1f3bff"/>
+            <rect x="392" y="392" width="156" height="5" fill="#8ea4ff"/>
+            <path d="M404 190v230" stroke="#fff" stroke-width="12" opacity=".6" stroke-linecap="round"/>
+            <path d="M524 196v226" stroke="#7b8ba3" stroke-width="9" opacity=".35" stroke-linecap="round"/>
+            <rect x="440" y="230" width="60" height="70" rx="8" fill="#fff" opacity=".92" stroke="#c3cddb"/>
+            <path d="M452 252h36M452 268h36M452 284h24" stroke="#93a5bd" stroke-width="4" stroke-linecap="round"/>
+          </g>
+
+          <g class="float f3">
+            <ellipse cx="332" cy="524" rx="106" ry="16" fill="#000" opacity=".55" filter="url(#soft)"/>
+            <rect x="246" y="494" width="172" height="22" rx="9" fill="#242c3d"/>
+            <rect x="246" y="494" width="172" height="8" rx="4" fill="#69788e"/>
+            <rect x="300" y="408" width="118" height="88" rx="22" fill="url(#gRed)"/>
+            <path d="M312 418h94" stroke="#fff" stroke-width="7" opacity=".5" stroke-linecap="round"/>
+            <g stroke="#7d0a24" stroke-width="4" opacity=".45"><path d="M318 408v88M336 408v88M354 408v88M372 408v88M390 408v88"/></g>
+            <circle cx="282" cy="452" r="50" fill="url(#gBlue)"/>
+            <circle cx="282" cy="452" r="50" fill="none" stroke="#0a1a7a" stroke-width="3"/>
+            <circle cx="282" cy="452" r="31" fill="#08124a" opacity=".92"/>
+            <circle cx="282" cy="452" r="31" fill="none" stroke="#8ea4ff" stroke-width="2.4"/>
+            <g fill="#dbe4ff"><path d="M282 432l8 14-8 14-8-14z"/><path d="M302 452l-14 8-14-8 14-8z" opacity=".5"/></g>
+            <path d="M250 430a36 36 0 0 1 28-21" stroke="#c8d6ff" stroke-width="4.5" fill="none" opacity=".7" stroke-linecap="round"/>
+            <rect x="250" y="408" width="28" height="18" rx="6" fill="url(#gSteel)"/>
+            <circle cx="296" cy="390" r="15" fill="#fff6c9" stroke="#8a6a12" stroke-width="2"/>
+            <path d="M296 390l9-8" stroke="#ff2d55" stroke-width="2.8" stroke-linecap="round"/>
+            <rect x="416" y="424" width="20" height="32" rx="6" fill="url(#gBrass)"/>
+          </g>
+
+          <g>
+            <rect x="40" y="466" width="142" height="22" rx="11" fill="url(#gPipeW)"/>
+            <rect x="40" y="466" width="142" height="7" rx="4" fill="#fff" opacity=".85"/>
+            <rect x="40" y="498" width="112" height="20" rx="10" fill="url(#gPipeG)"/>
+            <rect x="40" y="498" width="112" height="6" rx="3" fill="#b8ffd6" opacity=".6"/>
+            <rect x="170" y="463" width="28" height="28" rx="6" fill="url(#gBrass)"/>
+            <g stroke="#8a6410" stroke-width="1.4" opacity=".6"><path d="M178 463v28M188 463v28"/></g>
+            <rect x="148" y="495" width="26" height="26" rx="6" fill="url(#gBrass)"/>
+            <rect x="208" y="462" width="34" height="30" rx="8" fill="url(#gPipeG)"/>
+            <rect x="208" y="462" width="34" height="9" rx="4" fill="#b8ffd6" opacity=".55"/>
+            <rect x="204" y="496" width="30" height="24" rx="7" fill="url(#gPipeW)"/>
+            <ellipse cx="120" cy="528" rx="98" ry="10" fill="#000" opacity=".45"/>
+          </g>
+
+          <g transform="translate(520 496)">
+            <ellipse cx="0" cy="46" rx="70" ry="12" fill="#000" opacity=".5" filter="url(#soft)"/>
+            <rect x="-74" y="6" width="34" height="26" rx="6" fill="url(#gPipeW)"/>
+            <rect x="40" y="6" width="34" height="26" rx="6" fill="url(#gPipeG)"/>
+            <path d="M-42 0h84l-11 22h-62z" fill="url(#gBrass)"/>
+            <path d="M-42 0h84l-4 8h-76z" fill="#fff6c9" opacity=".8"/>
+            <rect x="-28" y="-18" width="56" height="22" rx="7" fill="url(#gBrass)"/>
+            <rect x="-28" y="-18" width="56" height="8" rx="4" fill="#fffbe0" opacity=".85"/>
+            <g stroke="#8a6410" stroke-width="1.6" opacity=".55"><path d="M-19 -18v22M-7 -18v22M5 -18v22M17 -18v22"/></g>
+          </g>
+
+          <g fill="#fff6c9" opacity=".9"><circle cx="588" cy="112" r="3.2"/><circle cx="86" cy="90" r="2.4"/><circle cx="330" cy="140" r="2.8"/><circle cx="604" cy="300" r="2.2"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>كشف تسربات المياه بالأجهزة الصوتية</span><span>سباكة عامة متكاملة</span><span>تأسيس مواسير</span><span>سخانات غاز إشعال ذاتي</span><span>مواتير المياه</span><span>فلاتر المياه</span><span>العزل المائي</span><span>الأدوات الصحية</span><span>لحام البانيوهات والخزانات</span>
+      <span>كشف تسربات المياه بالأجهزة الصوتية</span><span>سباكة عامة متكاملة</span><span>تأسيس مواسير</span><span>سخانات غاز إشعال ذاتي</span><span>مواتير المياه</span><span>فلاتر المياه</span><span>العزل المائي</span><span>الأدوات الصحية</span><span>لحام البانيوهات والخزانات</span>
+    </div>
+  </div>
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><h2><span class="grad">الخدمات</span><span class="bar"></span></h2></div>
+        <p class="sec-sub">اضغط على أي خدمة لتفتح صفحتها بالتفاصيل ووسائل التواصل.</p>
+      </div>
+      <div class="services" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="platforms">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><h2 style="font-size:clamp(20px,5vw,28px)"><span class="grad">المنصات</span><span class="bar"></span></h2></div>
+        <p class="sec-sub">كل حسابات سباك ميامي في مكان واحد.</p>
+      </div>
+      <div class="social-row reveal">
+        <a class="soc soc-fb" href="https://www.facebook.com/profile.php?id=61597194539257" target="_blank" rel="noopener" aria-label="فيسبوك">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M15.6 8.4h2.3V5.5h-2.7c-2.4 0-3.8 1.4-3.8 3.9v1.8H9.3v3h2.1V21h3.3v-6.8h2.3l.4-3h-2.7V9.7c0-.9.3-1.3 1-1.3z"/></svg></span>
+          فيسبوك
+        </a>
+        <a class="soc soc-wa" href="https://wa.me/201283482864" target="_blank" rel="noopener" aria-label="واتساب">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4zm-3.3 4.2c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 2 .8 2.4.7 2.9.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.2-.4-.3-.4-.5-.4z"/></svg></span>
+          واتساب
+        </a>
+        <a class="soc soc-ig" href="https://www.instagram.com/ww.w.mohamedreda18101988/" target="_blank" rel="noopener" aria-label="انستجرام">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="16.8" cy="7.2" r="1.2" fill="#fff" stroke="none"/></svg></span>
+          انستجرام
+        </a>
+        <a class="soc soc-tt" href="https://www.tiktok.com/@lacosta3232_" target="_blank" rel="noopener" aria-label="تيك توك">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M14.2 3h2.5c.3 2 1.6 3.4 3.6 3.7v2.6c-1.3 0-2.5-.4-3.6-1.1v6.4a5.5 5.5 0 1 1-5.5-5.5c.3 0 .6 0 .9.1v2.7a2.8 2.8 0 1 0 2 2.7V3z"/><path d="M6.6 6.2c1-1.6 2.3-2.5 4.1-2.9" stroke="#25f4ee" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".9"/></svg></span>
+          تيك توك
+        </a>
+        <a class="soc soc-th" href="https://www.threads.com/@ww.w.mohamedreda18101988" target="_blank" rel="noopener" aria-label="ثريدز">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><path d="M16.6 8.6c-.7-2-2.4-3.1-4.6-3.1-3.2 0-5.4 2.3-5.4 6.4 0 4.2 2.2 6.5 5.5 6.5 2.7 0 4.5-1.4 4.5-3.4 0-1.8-1.5-3-3.8-3-2 0-3.4 1-3.4 2.5 0 1.3 1.1 2.2 2.6 2.2 2.2 0 3.9-1.8 3.9-4.6 0-1.6-.4-2.9-1.3-3.9"/></svg></span>
+          ثريدز
+        </a>
+        <a class="soc soc-yt" href="https://www.youtube.com/@sabakmiami" target="_blank" rel="noopener" aria-label="يوتيوب">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.4 8.2a3 3 0 0 0-2.1-2.1C17.5 5.6 12 5.6 12 5.6s-5.5 0-7.3.5A3 3 0 0 0 2.6 8.2 31 31 0 0 0 2.2 12a31 31 0 0 0 .4 3.8 3 3 0 0 0 2.1 2.1c1.8.5 7.3.5 7.3.5s5.5 0 7.3-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10.2 15V9l5.2 3z"/></svg></span>
+          يوتيوب
+        </a>
+        <a class="soc soc-map" href="https://maps.google.com/?cid=2101750405662593324" target="_blank" rel="noopener" aria-label="خرائط جوجل">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+          جوجل ماب
+        </a>
+        <a class="soc soc-site" href="https://sabak-miami.pages.dev" target="_blank" rel="noopener" aria-label="الموقع الأصلي">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#3a2500" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.6"/><path d="M3.5 12h17M12 3.4c2.5 2.7 3.8 5.6 3.8 8.6s-1.3 5.9-3.8 8.6c-2.5-2.7-3.8-5.6-3.8-8.6s1.3-5.9 3.8-8.6z"/></svg></span>
+          الموقع
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><h2><span class="grad">الحجز والتواصل</span><span class="bar"></span></h2></div>
+      </div>
+      <div class="contact reveal">
+        <div>
+          <p class="booking-line">للحجز والاستعلام وتحديد الموعد عبر التواصل</p>
+          <p class="sec-sub">اتصل أو أرسل رسالة على واتساب، وسيتم تحديد الموعد المناسب.</p>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="tel:01283482864">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+              اتصال
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/201283482864" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4z"/></svg>
+              واتساب
+            </a>
+          </div>
+        </div>
+        <div class="contact-rows">
+          <div class="crow">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg></span>
+            <span><b>هاتف وواتساب</b><a href="tel:01283482864">01283482864</a></span>
+          </div>
+          <div class="crow">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8fa6" stroke-width="2" stroke-linecap="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <span><b>العنوان</b>57 شارع محمود العيسوي، ميامي، الإسكندرية</span>
+          </div>
+          <div class="crow">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#16d97a" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+            <span><b>مواعيد العمل</b>
+              <div class="hours-table"><span>السبت إلى الخميس</span><span>12 ظهرا إلى 10 مساء</span><span>الجمعة</span><span class="off">إجازة</span></div>
+            </span>
+          </div>
+          <div class="crow">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#8ea4ff" stroke-width="2" stroke-linecap="round"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M6 10.5V20h12v-9.5"/></svg></span>
+            <span><b>صاحب العمل</b>محمد أبو رضا</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec-head reveal" style="margin-top:28px">
+        <div><h2 style="font-size:clamp(20px,5vw,28px)"><span class="grad">مناطق الخدمة</span><span class="bar"></span></h2></div>
+      </div>
+      <div class="areas reveal">
+        <span class="chip">ميامي</span>
+        <span class="chip">العيسوي</span>
+        <span class="chip">٥٧</span>
+        <span class="chip">إسكندر إبراهيم</span>
+        <span class="chip">جمال عبد الناصر</span>
+        <span class="chip">سرايا ماركت</span>
+        <span class="chip">طأطأ</span>
+        <span class="chip">العلا</span>
+        <span class="chip">أوائل</span>
+      </div>
+
+      <div class="link-card reveal">
+        <span class="lc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#3a2500" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.6"/><path d="M3.5 12h17M12 3.4c2.5 2.7 3.8 5.6 3.8 8.6s-1.3 5.9-3.8 8.6c-2.5-2.7-3.8-5.6-3.8-8.6s1.3-5.9 3.8-8.6z"/></svg></span>
+        <div>
+          <b>الموقع الأصلي: سباك ميامي</b>
+          <small>هذه المنصة إضافة إلى الموقع الأصلي، وليست بديلا عنه.</small>
+        </div>
+        <a class="btn btn-ghost" href="https://sabak-miami.pages.dev" target="_blank" rel="noopener">فتح الموقع</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="detail" id="detailView"></section>
+</main>
+
+<footer>
+  <div class="fmarquee" aria-hidden="true">
+    <div class="ticker-track">
+      <span>كشف تسربات المياه بالأجهزة الصوتية</span><span>سباكة عامة متكاملة</span><span>تأسيس مواسير</span><span>سخانات غاز إشعال ذاتي</span><span>مواتير المياه</span><span>فلاتر المياه</span><span>العزل المائي</span><span>الأدوات الصحية</span><span>لحام البانيوهات والخزانات</span>
+      <span>كشف تسربات المياه بالأجهزة الصوتية</span><span>سباكة عامة متكاملة</span><span>تأسيس مواسير</span><span>سخانات غاز إشعال ذاتي</span><span>مواتير المياه</span><span>فلاتر المياه</span><span>العزل المائي</span><span>الأدوات الصحية</span><span>لحام البانيوهات والخزانات</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="fname">سباك ميامي · محمد أبو رضا</div>
+    <div class="fsub">سباكة وكشف تسربات المياه · ميامي، الإسكندرية</div>
+    <div class="fline">© سباك ميامي · جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-gold" href="tel:01283482864">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+    اتصال
+  </a>
+  <a class="btn btn-wa" href="https://wa.me/201283482864" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4z"/></svg>
+    واتساب
+  </a>
+</div>
+<script>
+const TEL='tel:01283482864', WA='https://wa.me/201283482864';
+const IC={
+ sound:'<path d="M11 4.5a5 5 0 0 1 5 5v4a5 5 0 0 1-10 0v-4a5 5 0 0 1 5-5z"/><path d="M5.5 13a5.5 5.5 0 0 0 11 0"/><path d="M11 18.5v2"/><path d="M3 6.5A9.5 9.5 0 0 1 4.6 3"/><path d="M19 6.5A9.5 9.5 0 0 0 17.4 3"/>',
+ wrench:'<path d="M14.7 6.3a3.9 3.9 0 0 1 5.3 4.4l-2.3-2.3-1.9 1.9 2.3 2.3a3.9 3.9 0 0 1-4.4-5.3L5.6 15a2.2 2.2 0 1 0 3.1 3.1l8.1-8.1"/><path d="M4 4.5h4.5v4.5"/>',
+ pipes:'<path d="M4 8h6.5a3 3 0 0 1 3 3v9"/><path d="M4 5.5v5"/><path d="M13.5 20h6.5"/><path d="M17 8.5h3.5"/><path d="M13.5 4.5h4"/>',
+ heater:'<rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 16.5h6"/><path d="M12 7.2c1.4 1.2 2.2 2.2 2.2 3.4a2.2 2.2 0 0 1-4.4 0c0-1.2.8-2.2 2.2-3.4z"/>',
+ motor:'<circle cx="10" cy="12" r="5.5"/><path d="M10 9v6M7 12h6"/><path d="M15.5 8.5h3.5v7h-3.5"/><path d="M19 10.5h2M19 13.5h2"/><path d="M6 20h12"/>',
+ filter:'<path d="M7 3.5h10l-1.2 6.2a3 3 0 0 1-2.9 2.4h-1.8a3 3 0 0 1-2.9-2.4z"/><path d="M12 12.2v8"/><path d="M9 20.5h6"/><path d="M9.2 6.5h5.6"/>',
+ shield:'<path d="M12 3.2 5.5 5.6v5.9c0 4 2.7 7.4 6.5 9.3 3.8-1.9 6.5-5.3 6.5-9.3V5.6z"/><path d="M9.5 12.2 11.3 14l3.4-3.6"/>',
+ sanitary:'<path d="M6 4.5h7v6.5H6z"/><path d="M4.5 11h10v2.5a3 3 0 0 1-3 3H7.5a3 3 0 0 1-3-3z"/><path d="M9.5 4.5V3"/><path d="M17 8h2.5v9.5H17"/><path d="M16 20.5h5"/>',
+ weld:'<path d="M4.5 15.5h9v4h-9z"/><path d="M6 15.5V9.2a3.2 3.2 0 0 1 6.4 0v6.3"/><path d="M16.5 4.5c1.2 1.6 1.2 3 0 4.6-1.2-1.6-1.2-3 0-4.6z"/><path d="M19 12h2M18.6 14.6l1.6.9M18.6 9.4l1.6-.9"/>'
+};
+const S=[
+ {n:'كشف تسربات المياه بالأجهزة الصوتية',ic:'sound',a:['#00d4ff','#9becff','#006d8a'],
+  d:'نستخدم أجهزة الاستماع الصوتية لتحديد مكان التسرب في شبكة المواسير والأحواض والخزانات، ثم نعرض نتيجة الفحص وخطة الإصلاح المناسبة.',
+  it:['تحديد موضع التسرب دون تكسير عشوائي','فحص شبكة المواسير وأحواض الحمامات','فحص الخزانات ومواسير التغذية والصرف']},
+ {n:'سباكة عامة متكاملة',ic:'wrench',a:['#ffb703','#ffe08a','#a06a00'],
+  d:'أعمال السباكة الكاملة للشقق والمحلات: إصلاح التسريبات، وتغيير الخلاطات والسيفونات، وصيانة الحمامات والمطابخ، وتركيب الأطقم الصحية.',
+  it:['إصلاح التسريبات وتغيير الوصلات التالفة','تغيير الخلاطات والسيفونات ومواسير الصرف','صيانة الحمامات والمطابخ بالكامل']},
+ {n:'تأسيس مواسير',ic:'pipes',a:['#8b5cf6','#c9b0ff','#4c1fa8'],
+  d:'تأسيس شبكات المياه والصرف في المباني الجديدة وأثناء التشطيب، بمواسير بولي وبي في سي، مع توزيع مناسب للضغط وتجربة الشبكة قبل الردم.',
+  it:['تأسيس مواسير التغذية والصرف','توزيع النقاط الصحية حسب المخطط','تجربة الشبكة وفحص الضغط قبل الردم']},
+ {n:'سخانات غاز إشعال ذاتي',ic:'heater',a:['#ff2d55','#ff9db0','#9c0f30'],
+  d:'تركيب وصيانة سخانات الغاز ذات الإشعال الذاتي، مع فحص الأمان وضبط اللهب وتوصيلات الغاز والمياه.',
+  it:['تركيب سخانات الغاز ذات الإشعال الذاتي','صيانة السخان وتنظيفه وضبط اللهب','فحص توصيلات الغاز والمياه والأمان']},
+ {n:'مواتير المياه',ic:'motor',a:['#1f3bff','#8ea4ff','#0a1a7a'],
+  d:'تركيب وصيانة مواتير المياه وضبط الضغط، واستبدال الموتور التالف، وفحص الخزان والمواسير المغذية له.',
+  it:['تركيب موتور المياه وتوصيله بالشبكة','ضبط الضغط ومعالجة ضعف المياه','استبدال الموتور التالف وفحص الخزان']},
+ {n:'فلاتر المياه',ic:'filter',a:['#16d97a','#a6ffc9','#0a7a3c'],
+  d:'تركيب فلاتر المياه المنزلية وتغيير الشمعات والفحم، وصيانة أجهزة التنقية وضبط تدفق المياه.',
+  it:['تركيب فلتر المياه المنزلي','تغيير الشمعة والفحم في الموعد','صيانة جهاز التنقية وضبط التدفق']},
+ {n:'العزل المائي',ic:'shield',a:['#00c2a8','#8bf3e3','#00766a'],
+  d:'عزل الأسطح والحمامات والخزانات بمواد العزل المائي والمواد الأسمنتية، لوقف رطوبة الجدران وتسرب المياه إلى الأسقف.',
+  it:['عزل أسطح وحمامات وخزانات','استخدام مواد عزل مائي وأسمنتي','معالجة رطوبة الجدران وتسرب الأسقف']},
+ {n:'الأدوات الصحية',ic:'sanitary',a:['#ff5c9d','#ffb3d0','#a30f52'],
+  d:'توريد وتركيب الأدوات الصحية: أحواض، ومراحيض معلقة، وخلاطات دفن، وبانيوهات، مع ضبط التوصيلات والصرف.',
+  it:['تركيب الأحواض والمراحيض المعلقة','تركيب الخلاطات وخلاطات الدفن','تركيب البانيوهات وضبط الصرف']},
+ {n:'لحام البانيوهات والخزانات',ic:'weld',a:['#ffd166','#fff0bd','#a87b10'],
+  d:'لحام فايبر جلاس للبانيوهات والخزانات، وإصلاح الشروخ، وتركيب وتوصيل خزان بولي أخضر وخزان أبيض.',
+  it:['لحام فايبر جلاس للبانيوهات والخزانات','إصلاح شروخ الخزانات وتجربة الإحكام','تركيب خزان بولي أخضر أو خزان أبيض وتوصيله']}
+];
+const CAPS=[
+ ['جهاز استماع صوتي لتحديد مكان التسرب','تسريب من وصلة مواسير قبل الإصلاح'],
+ ['خلاطات ووصلات نحاسية للتغيير والصيانة','خلاط مطبخ بعد التركيب والضبط'],
+ ['شبكة مواسير بولي بيضاء وخضراء بعد التأسيس','أكواع وطبات ويونيونات بولي جاهزة للتركيب'],
+ ['سخان غاز إشعال ذاتي بعد التركيب','لوحة تحكم السخان وضبط اللهب'],
+ ['موتور مياه مع مقياس ضغط','مقياس ضغط الموتور أثناء الضبط'],
+ ['فلتر مياه منزلي بشمعتين','شمعة فلتر جديدة قبل التركيب'],
+ ['لفة عزل مائي أسود وفرشاة التطبيق','فرد طبقة العزل على السطح'],
+ ['مرحاض معلق وحوض داخل حمام','خلاط حوض بعد التركيب'],
+ ['لحام خزان بولي أخضر بمسدس حراري','إصلاح فايبر جلاس لبانيو أبيض']
+];
+S.forEach((s,i)=>{s.c1=CAPS[i][0];s.c2=CAPS[i][1]});
+const hex2rgb=h=>{const n=parseInt(h.slice(1),16);return [n>>16&255,n>>8&255,n&255].join(',')};
+const vars=s=>`--a:${s.a[0]};--a-lt:${s.a[1]};--a-dp:${s.a[2]};--a-soft:rgba(${hex2rgb(s.a[0])},.4)`;
+const ico=s=>`<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${IC[s.ic]}</svg>`;
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg>';
+const telI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>';
+const waI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4z"/></svg>';
+const tick='<svg viewBox="0 0 24 24" fill="none" stroke="#16d97a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 9.5 17 19 7"/></svg>';
+
+const grid=document.getElementById('servicesGrid');
+const dv=document.getElementById('detailView');
+const hv=document.getElementById('homeView');
+
+grid.innerHTML=S.map((s,i)=>`
+  <button class="tile reveal" data-i="${i}" style="${vars(s)};transition-delay:${i*55}ms" aria-label="${s.n}">
+    <img class="tile-photo" src="p${i+1}.webp" alt="${s.n}" width="420" height="315" loading="lazy" decoding="async">
+    <span class="veil"></span>
+    <span class="edge"></span>
+    <span class="tile-ico">${ico(s)}</span>
+    <span class="tile-name">${s.n}</span>
+    <span class="tile-more">تفاصيل الخدمة ${arrow}</span>
+  </button>`).join('');
+
+function openS(i){
+  const s=S[i]; if(!s) return;
+  dv.innerHTML=`<div class="wrap">
+    <button class="back" id="backBtn">${arrow} رجوع إلى الخدمات</button>
+    <div class="detail-card" style="${vars(s)}">
+      <div class="detail-head">
+        <span class="tile-ico">${ico(s)}</span>
+        <div><div class="kicker">سباك ميامي · محمد أبو رضا</div><h3>${s.n}</h3></div>
+      </div>
+      <p>${s.d}</p>
+      <div class="gallery">
+        <figure><img src="p${i+1}.webp" alt="${s.n}" width="760" height="570" loading="lazy" decoding="async"><figcaption>${s.c1}</figcaption></figure>
+        <figure><img src="q${i+1}.webp" alt="${s.n}" width="760" height="570" loading="lazy" decoding="async"><figcaption>${s.c2}</figcaption></figure>
+      </div>
+      <ul>${s.it.map(t=>`<li>${tick}<span>${t}</span></li>`).join('')}</ul>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="${TEL}">${telI} اتصال</a>
+        <a class="btn btn-wa" href="${WA}" target="_blank" rel="noopener">${waI} واتساب</a>
+      </div>
+      <div class="note">للحجز والاستعلام وتحديد الموعد عبر التواصل. المواعيد: السبت إلى الخميس، 12 ظهرا إلى 10 مساء. الجمعة إجازة.</div>
+    </div>
+  </div>`;
+  hv.classList.add('off'); dv.classList.add('on');
+  document.getElementById('backBtn').addEventListener('click',()=>{location.hash=''});
+  document.title=s.n+' | سباك ميامي بلاتفورم';
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function goHome(){
+  hv.classList.remove('off'); dv.classList.remove('on'); dv.innerHTML='';
+  document.title='سباك ميامي بلاتفورم | سباكة وكشف تسربات المياه - محمد أبو رضا';
+}
+grid.addEventListener('click',e=>{const b=e.target.closest('.tile'); if(b) location.hash='s'+(Number(b.dataset.i)+1)});
+function route(){const m=location.hash.match(/^#s(\d+)$/); m?openS(Number(m[1])-1):goHome()}
+window.addEventListener('hashchange',route); route();
+
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
